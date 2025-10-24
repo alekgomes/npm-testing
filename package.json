@@ -1,0 +1,19 @@
+{
+  "name": "monorepo-rn",
+  "private": true,
+  "workspaces": [
+    "projectA",
+    "projectB",
+    "projectC"
+  ],
+  "scripts": {
+    "start:A": "npm run start -w projectA -- --port=8081",
+    "start:B": "npm run start -w projectB -- --port=8082",
+    "start:C": "npm run start -w projectC -- --port=8083",
+    "run-android:A": "npm run android -w projectA",
+    "run-android:B": "npm run android -w projectB",
+    "run-android:C": "npm run android -w projectC",
+    "start:all": "npm run start:A & npm run start:B & npm run start:C",
+    "android:all": "npm run run-android:A & npm run run-android:B & npm run run-android:C"
+  }
+}
